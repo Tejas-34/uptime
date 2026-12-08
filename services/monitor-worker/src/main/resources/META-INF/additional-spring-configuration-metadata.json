@@ -1,0 +1,71 @@
+{
+  "groups": [
+    {
+      "name": "app",
+      "type": "java.lang.Object",
+      "description": "Application custom configuration properties."
+    },
+    {
+      "name": "app.checker",
+      "type": "java.lang.Object",
+      "description": "Application health check settings."
+    },
+    {
+      "name": "app.scheduler",
+      "type": "java.lang.Object",
+      "description": "Application check scheduler settings."
+    },
+    {
+      "name": "app.mail",
+      "type": "java.lang.Object",
+      "description": "Application mail settings."
+    }
+  ],
+  "properties": [
+    {
+      "name": "app.frontend-url",
+      "type": "java.lang.String",
+      "description": "Frontend application URL."
+    },
+    {
+      "name": "app.mail.from",
+      "type": "java.lang.String",
+      "description": "Default from email address."
+    },
+    {
+      "name": "app.checker.connection-timeout-ms",
+      "type": "java.lang.Integer",
+      "description": "Connection timeout in milliseconds for health checks."
+    },
+    {
+      "name": "app.checker.read-timeout-ms",
+      "type": "java.lang.Integer",
+      "description": "Read timeout in milliseconds for health checks."
+    },
+    {
+      "name": "app.checker.user-agent",
+      "type": "java.lang.String",
+      "description": "User agent sent during health checks."
+    },
+    {
+      "name": "app.checker.max-response-body-size",
+      "type": "java.lang.Integer",
+      "description": "Maximum response body size in bytes to read."
+    },
+    {
+      "name": "app.checker.max-redirects",
+      "type": "java.lang.Integer",
+      "description": "Maximum number of HTTP redirects to follow."
+    },
+    {
+      "name": "app.scheduler.fixed-rate-ms",
+      "type": "java.lang.Long",
+      "description": "Fixed rate delay between scheduler runs."
+    },
+    {
+      "name": "app.scheduler.initial-delay-ms",
+      "type": "java.lang.Long",
+      "description": "Initial delay before first scheduler run."
+    }
+  ]
+}

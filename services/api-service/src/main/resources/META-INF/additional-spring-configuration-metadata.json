@@ -1,0 +1,41 @@
+{
+  "groups": [
+    {
+      "name": "app",
+      "type": "java.lang.Object",
+      "description": "Application custom configuration properties."
+    },
+    {
+      "name": "app.mail",
+      "type": "java.lang.Object",
+      "description": "Application mail properties."
+    },
+    {
+      "name": "app.monitor",
+      "type": "java.lang.Object",
+      "description": "Application monitor properties."
+    }
+  ],
+  "properties": [
+    {
+      "name": "app.frontend-url",
+      "type": "java.lang.String",
+      "description": "Frontend application URL."
+    },
+    {
+      "name": "app.mail.from",
+      "type": "java.lang.String",
+      "description": "Default from email address."
+    },
+    {
+      "name": "app.monitor.max-per-user",
+      "type": "java.lang.Integer",
+      "description": "Maximum number of monitors allowed per user."
+    },
+    {
+      "name": "app.monitor.max-per-project",
+      "type": "java.lang.Integer",
+      "description": "Maximum number of monitors allowed per project."
+    }
+  ]
+}

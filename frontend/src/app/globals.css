@@ -1,0 +1,218 @@
+@import "tailwindcss";
+
+@layer base {
+  :root,
+  .dark {
+    --bg-main: #0d1117;
+    --bg-canvas: #0b0d13;
+    --bg-sidebar: #111318;
+    --bg-card: #161b22;
+    --bg-card-hover: #1c212a;
+    --border-subtle: #21262d;
+    --border-muted: #30363d;
+    --border-highlight: #3b82f6;
+
+    --color-up: #22c55e;
+    --color-up-bg: rgba(34, 197, 94, 0.1);
+    --color-up-border: rgba(34, 197, 94, 0.25);
+
+    --color-down: #f43f5e;
+    --color-down-bg: rgba(244, 63, 94, 0.12);
+    --color-down-border: rgba(244, 63, 94, 0.25);
+
+    --color-paused: #f59e0b;
+    --color-paused-bg: rgba(245, 158, 11, 0.12);
+    --color-paused-border: rgba(245, 158, 11, 0.25);
+
+    --color-brand: #2563eb;
+    --color-brand-hover: #1d4ed8;
+    --color-brand-light: #3b82f6;
+
+    --text-primary: #f0f6fc;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+  }
+
+  html.light,
+  .light {
+    --bg-main: #f8fafc;
+    --bg-canvas: #ffffff;
+    --bg-sidebar: #f1f5f9;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f1f5f9;
+    --border-subtle: #e2e8f0;
+    --border-muted: #cbd5e1;
+    --border-highlight: #2563eb;
+
+    --color-up: #16a34a;
+    --color-up-bg: rgba(22, 163, 74, 0.1);
+    --color-up-border: rgba(22, 163, 74, 0.25);
+
+    --color-down: #e11d48;
+    --color-down-bg: rgba(225, 29, 72, 0.1);
+    --color-down-border: rgba(225, 29, 72, 0.25);
+
+    --color-paused: #d97706;
+    --color-paused-bg: rgba(217, 119, 6, 0.1);
+    --color-paused-border: rgba(217, 119, 6, 0.25);
+
+    --color-brand: #2563eb;
+    --color-brand-hover: #1d4ed8;
+    --color-brand-light: #3b82f6;
+
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    min-height: 100vh;
+    font-family: var(--font-inter, 'Inter', system-ui, -apple-system, sans-serif);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  html.light body {
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  html.light section,
+  html.light .bg-\[\#0f1420\],
+  html.light .bg-\[\#161b22\] {
+    background-color: #ffffff !important;
+    border-color: #e2e8f0 !important;
+  }
+
+  html.light aside,
+  html.light nav.bg-\[\#0d1117\],
+  html.light header.bg-\[\#0d1117\] {
+    background-color: #ffffff !important;
+    border-color: #e2e8f0 !important;
+  }
+
+  html.light .text-white {
+    color: #0f172a !important;
+  }
+  html.light .text-slate-200,
+  html.light .text-slate-300 {
+    color: #1e293b !important;
+  }
+  html.light .text-slate-400 {
+    color: #475569 !important;
+  }
+  html.light .border-slate-800,
+  html.light .border-slate-800\/90,
+  html.light .border-slate-800\/70,
+  html.light .border-slate-700\/80,
+  html.light .border-\[\#21262d\] {
+    border-color: #e2e8f0 !important;
+  }
+  html.light .bg-\[\#0b0f17\],
+  html.light .bg-slate-900,
+  html.light .bg-slate-950 {
+    background-color: #f1f5f9 !important;
+  }
+
+  ::selection {
+    background-color: #2563eb;
+    color: #ffffff;
+  }
+}
+
+/* Gauge Arc Animation & Styling */
+.gauge-track {
+  stroke: #21262d;
+  stroke-linecap: round;
+}
+
+.gauge-fill {
+  stroke: #f59e0b;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.8s ease-in-out;
+}
+
+.gauge-bg {
+  stroke: #252a36;
+  stroke-width: 14;
+  stroke-linecap: round;
+  fill: none;
+}
+
+.gauge-progress {
+  stroke: #10b981;
+  stroke-width: 14;
+  stroke-linecap: round;
+  stroke-dasharray: 283;
+  stroke-dashoffset: 45;
+  fill: none;
+}
+
+/* Ambient glow & mesh */
+.hero-glow-mesh {
+  background: radial-gradient(800px circle at center, rgba(16, 185, 129, 0.08), transparent 70%);
+}
+
+.hero-mesh-blue {
+  background: radial-gradient(circle at 50% 0%, rgba(30, 58, 138, 0.15), transparent 45%);
+}
+
+.carousel-slide {
+  transition: opacity 0.45s cubic-bezier(0.4, 0, 0.2, 1), transform 0.45s ease;
+}
+
+/* Radar & Ping Animation for Health Status */
+@keyframes radar-ping {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(2.2); opacity: 0; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+
+.radar-up {
+  position: relative;
+}
+.radar-up::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background-color: var(--color-up);
+  animation: radar-ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.radar-down {
+  position: relative;
+}
+.radar-down::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background-color: var(--color-down);
+  animation: radar-ping 1.5s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+/* Custom Scrollbar for Dark Theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #282e38;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b4252;
+}
+
+/* Tabular Numbers */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
